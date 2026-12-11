@@ -2,6 +2,8 @@
 
 ![Favorder](images/banner.jpg)
 
+**商店安装：** [Edge 加载项商店](https://microsoftedge.microsoft.com/addons/detail/aejngpahpecdlbdpphdofmlmfdkagdmd)（国内不用翻墙） · [Chrome 应用商店](https://chromewebstore.google.com/detail/bfekokjadkfgfkoklcaonmgnpgdidpdp) · [离线安装包](https://github.com/PepperSun/Favorder/releases/latest)
+
 Etsy 收藏很多，订单却很少？Favorder 是一个免费的浏览器插件，帮你找到只收藏不下单的原因。
 
 - 找出收藏多、订单少的商品
