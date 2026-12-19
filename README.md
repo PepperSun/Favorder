@@ -66,6 +66,28 @@ Edge 商店的插件也能装在 Chrome 上。在 Chrome 里打开 Edge 商店�
 
 ![修改建议](images/suggestions.jpg)
 
+## 常见场景
+
+### 收藏很多，订单很少？
+
+这是我做卖家时最头疼的问题，也是我做 Favorder 的原因。
+
+收藏多，说明用户感兴趣，只是兴趣还不足以让他们下单。Favorder 会继续分析收藏用户的行为，帮你找到可能的原因，比如：
+
+- **价格偏高**：Favorder 会告诉你，你的商品比用户收藏的商品贵多少。这时候你可以考虑打个折，或者给收藏用户发一张力度更大的优惠券。
+- **在选节日礼物**：Favorder 也能看出这个用户是不是一直在收藏节日礼品。如果是这样，可以考虑增加节日场景的商品图，或者写清楚节日前能送达。
+
+用户收藏的原因有很多。Favorder 会尽量多读取数据，帮你找到错失用户的那个点。
+
+### 浏览不多，订单也少？
+
+新卖家常遇到这个问题。数据虽然不多，也能看出一些线索。
+
+有浏览，说明你的标题和首图能吸引到一部分用户，别灰心。接下来可以看两个数：
+
+- **平均每次访问的浏览数**：如果每次访问会看好几个商品，说明你其他商品的标题和首图也有吸引力。用户看完还是走了，没有收藏，也没有关注店铺，问题有可能在描述和其他商品图。这些 Favorder 都会帮你算出来。
+- **广告点击率**（开通 Etsy Ads 后才有）：广告展示了多少次，有多少次变成了浏览。如果展示满 500 次，点击率还低于 1%，可以考虑先优化标题和首图。这个数 Favorder 也会帮你算出来。
+
 ## 隐私
 
 Favorder 只读取你自己店铺的数据，数据只存在你的浏览器里，不会上传云端。详见[隐私政策](https://niin.cc/favorder/privacy)。
@@ -77,3 +99,23 @@ Favorder 只读取你自己店铺的数据，数据只存在你的浏览器里�
 ---
 
 **English:** Favorder is a free browser extension for Etsy sellers. It finds listings that shoppers favorite but don't buy, and suggests what to change. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/bfekokjadkfgfkoklcaonmgnpgdidpdp) or [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/aejngpahpecdlbdpphdofmlmfdkagdmd).
+
+### Many favorites, few orders?
+
+This was my biggest problem as a seller, and it is why I made Favorder.
+
+Many favorites tell you that shoppers are interested. But the interest is not yet sufficient for an order. Favorder examines what these shoppers do, and finds possible causes. For example:
+
+- **The price is high.** Favorder tells you how much more your listing costs than the items that the shopper favorited. You can think about a discount, or a larger coupon for shoppers who favorited the listing.
+- **The shopper looks for a holiday gift.** Favorder also finds if a shopper favorites holiday gifts again and again. If so, you can add holiday photos, or tell shoppers clearly that the order arrives before the holiday.
+
+Shoppers favorite items for many reasons. Favorder collects as much data as possible to find the point where you lost the shopper.
+
+### Few views, few orders?
+
+New sellers often have this problem. You do not have much data yet, but the data still gives you some clues.
+
+If you have views, your title and first photo attract some shoppers. Do not give up. Next, look at two numbers:
+
+- **Views for each visit.** If shoppers look at many listings in one visit, the titles and first photos of your other listings also attract them. If shoppers still leave without a favorite or a shop follow, the cause can be in the description and the other photos. Favorder calculates these numbers for you.
+- **Click rate on Etsy Ads** (only if you use Etsy Ads). This is the percentage of ad views that become clicks. If an ad has 500 views or more and the click rate is less than 1%, think about changes to the title and first photo first. Favorder also calculates this number for you.
